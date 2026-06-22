@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUcolher - Login</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Roboto',sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#f0f4f9,#e6eef8);
+        }
+
+        .card{
+            width:100%;
+            max-width:430px;
+            background:white;
+            padding:45px;
+            border-radius:24px;
+            box-shadow:
+                    0 5px 20px rgba(0,0,0,.08),
+                    0 10px 35px rgba(0,0,0,.06);
+        }
+
+        .logo{
+            text-align:center;
+            margin-bottom:35px;
+        }
+
+        .logo h1{
+            font-size:42px;
+            color:#4285F4;
+            margin-bottom:10px;
+        }
+
+        .logo p{
+            color:#5f6368;
+            font-size:15px;
+        }
+
+        .welcome{
+            text-align:center;
+            margin-bottom:30px;
+        }
+
+        .welcome h2{
+            color:#202124;
+            font-size:28px;
+            margin-bottom:10px;
+        }
+
+        .welcome span{
+            color:#5f6368;
+            font-size:15px;
+        }
+
+        .google-btn{
+            width:100%;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:12px;
+
+            background:#4285F4;
+            color:white;
+
+            text-decoration:none;
+
+            padding:15px;
+            border-radius:12px;
+
+            font-size:16px;
+            font-weight:500;
+
+            transition:.25s;
+        }
+
+        .google-btn:hover{
+            background:#2f6edb;
+            transform:translateY(-2px);
+        }
+
+        .google-icon{
+            font-size:20px;
+        }
+
+        .divider{
+            margin:25px 0;
+            text-align:center;
+            color:#999;
+            font-size:14px;
+        }
+
+        .footer{
+            text-align:center;
+            margin-top:20px;
+            color:#5f6368;
+            font-size:13px;
+        }
+
+        .footer a{
+            color:#4285F4;
+            text-decoration:none;
+            font-weight:500;
+        }
+
+        .footer a:hover{
+            text-decoration:underline;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <div class="logo">
+        <h1>🐾 AUcolher</h1>
+        <p>Sistema de Adoção de Animais</p>
+    </div>
+
+    <div class="welcome">
+        <h2>Bem-vindo</h2>
+        <span>Entre com sua conta Google para continuar</span>
+    </div>
+
+    <a href="/oauth2/authorization/google" class="google-btn">
+        <span class="google-icon">🔐</span>
+        Entrar com Google
+    </a>
+
+    <div class="divider">
+        Encontre seu novo melhor amigo 🐶🐱
+    </div>
+
+    <div class="footer">
+        Não possui conta?
+        <a href="#">Cadastre-se</a>
+    </div>
+
+</div>
+
+</body>
+</html>
